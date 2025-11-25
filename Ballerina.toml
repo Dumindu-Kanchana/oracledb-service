@@ -1,0 +1,20 @@
+[package]
+org = "duminduk"
+name = "oracledb_service"
+version = "0.1.0"
+distribution = "2201.12.7"
+
+[[platform.java17.dependency]]
+groupId = "com.oracle.database.jdbc"
+artifactId = "ojdbc11"
+version = "23.2.0.0"
+
+[[platform.java17.dependency]]
+groupId = "com.oracle.database.xml"
+artifactId = "xdb"
+version = "21.1.0.0"
+
+[[platform.java17.dependency]]
+groupId = "com.oracle.database.xml"
+artifactId = "xmlparserv2"
+version = "12.2.0.1"
