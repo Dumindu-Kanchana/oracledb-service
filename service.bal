@@ -3,8 +3,17 @@ import ballerina/log;
 import ballerina/sql;
 import ballerinax/oracledb;
 
+type DBConfig record {|
+    string host;
+    string user;
+    string password;
+    string database;
+    int port;
+|};
+
 configurable string dbUser = "wso2";
 configurable string dbPassword = "wso2";
+configurable DBConfig newdbClient = ?;
 
 // Configure DB connection
 final oracledb:Client dbClient = check new ("localhost", dbUser, dbPassword,
