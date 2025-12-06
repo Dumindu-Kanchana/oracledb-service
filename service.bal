@@ -3,8 +3,11 @@ import ballerina/log;
 import ballerina/sql;
 import ballerinax/oracledb;
 
+configurable string dbUser = "wso2";
+configurable string dbPassword = "wso2";
+
 // Configure DB connection
-final oracledb:Client dbClient = check new ("localhost", "wso2", "wso2",
+final oracledb:Client dbClient = check new ("localhost", dbUser, dbPassword,
     connectionPool = {
         connectionTestQuery: "SELECT 1 FROM DUAL",
         idleTimeout: 20,
